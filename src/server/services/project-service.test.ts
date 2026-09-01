@@ -9,7 +9,12 @@ const revision = (id: string, version: number) => ({
   id,
   projectId: "project",
   version,
-  scene: { schemaVersion: 1, units: "mm", floors: [] },
+  scene: {
+    schemaVersion: 1,
+    units: "mm",
+    project: { id: "project", name: "Project" },
+    floors: [],
+  },
   createdAt: new Date(),
 });
 
@@ -47,9 +52,7 @@ describe("ProjectService revisions", () => {
     const service = new ProjectService(repository, {
       ensureLocalOwner: async () => "owner",
     });
-
     const restored = await service.restoreRevision("project", "revision-1");
-
     expect(restored.version).toBe(2);
     expect(capturedScene).toEqual(source.scene);
     expect(source.version).toBe(1);

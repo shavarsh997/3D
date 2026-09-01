@@ -1,5 +1,6 @@
 import type { Prisma, Project, ProjectRevision } from "@prisma/client";
 import { prisma } from "@/db/prisma";
+import type { ProjectScene } from "@/domain/scene/types";
 
 export type ProjectRecord = Project & {
   currentRevision: ProjectRevision | null;
@@ -12,7 +13,7 @@ export interface ProjectRepositoryPort {
     name: string;
     description?: string | null;
     ownerId: string;
-    scene: Prisma.InputJsonValue;
+    scene: ProjectScene;
   }): Promise<ProjectRecord>;
   update(
     id: string,
@@ -52,7 +53,7 @@ export class ProjectRepository implements ProjectRepositoryPort {
     name: string;
     description?: string | null;
     ownerId: string;
-    scene: Prisma.InputJsonValue;
+    scene: ProjectScene;
   }) {
     return prisma.$transaction(async (tx) => {
       const project = await tx.project.create({
@@ -62,8 +63,12 @@ export class ProjectRepository implements ProjectRepositoryPort {
           ownerId: input.ownerId,
         },
       });
+      const scene = {
+        ...input.scene,
+        project: { id: project.id, name: project.name },
+      } as unknown as Prisma.InputJsonValue;
       const revision = await tx.projectRevision.create({
-        data: { projectId: project.id, version: 1, scene: input.scene },
+        data: { projectId: project.id, version: 1, scene },
       });
       return tx.project.update({
         where: { id: project.id },

@@ -1,0 +1,1602 @@
+{
+  "schemaVersion": 3,
+  "units": "mm",
+  "project": {
+    "id": "demo-apartment-calculation-001",
+    "name": "Complex Apartment Geometry + Quantity Demo"
+  },
+  "calculationProfile": {
+    "floorAreaSource": "room.floorPolygon",
+    "roomWallAreaSource": "room.boundaryEdges + room.floorPolygon edge lengths",
+    "subtractOpeningsFromWallFinish": true,
+    "subtractColumnsFromFloorFinish": true,
+    "baseboardRule": "room perimeter minus widths of door openings with bottomMm=0",
+    "structuralWallVolumeSource": "wall centerline length × thickness × height minus opening volumes",
+    "note": "demoExpectedMetrics are test fixtures only; never use them as runtime source of truth"
+  },
+  "floors": [
+    {
+      "id": "floor-1",
+      "name": "Floor 1",
+      "elevationMm": 0,
+      "ceilingHeightMm": 2800,
+      "vertices": [
+        {
+          "id": "v-0-0",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "id": "v-1-0",
+          "x": 4200,
+          "y": 0
+        },
+        {
+          "id": "v-2-0",
+          "x": 8200,
+          "y": 0
+        },
+        {
+          "id": "v-3-0",
+          "x": 12000,
+          "y": 0
+        },
+        {
+          "id": "v-0-1",
+          "x": 0,
+          "y": 3600
+        },
+        {
+          "id": "v-1-1",
+          "x": 4200,
+          "y": 3600
+        },
+        {
+          "id": "v-2-1",
+          "x": 8200,
+          "y": 3600
+        },
+        {
+          "id": "v-3-1",
+          "x": 12000,
+          "y": 3600
+        },
+        {
+          "id": "v-0-2",
+          "x": 0,
+          "y": 6200
+        },
+        {
+          "id": "v-1-2",
+          "x": 4200,
+          "y": 6200
+        },
+        {
+          "id": "v-2-2",
+          "x": 8200,
+          "y": 6200
+        },
+        {
+          "id": "v-3-2",
+          "x": 12000,
+          "y": 6200
+        },
+        {
+          "id": "v-0-3",
+          "x": 0,
+          "y": 9000
+        },
+        {
+          "id": "v-1-3",
+          "x": 4200,
+          "y": 9000
+        },
+        {
+          "id": "v-2-3",
+          "x": 8200,
+          "y": 9000
+        },
+        {
+          "id": "v-3-3",
+          "x": 12000,
+          "y": 9000
+        }
+      ],
+      "walls": [
+        {
+          "id": "ext-top-1",
+          "from": "v-0-0",
+          "to": "v-1-0",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 2800
+        },
+        {
+          "id": "ext-bottom-1",
+          "from": "v-0-3",
+          "to": "v-1-3",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 2800
+        },
+        {
+          "id": "ext-top-2",
+          "from": "v-1-0",
+          "to": "v-2-0",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 2800
+        },
+        {
+          "id": "ext-bottom-2",
+          "from": "v-1-3",
+          "to": "v-2-3",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 2800
+        },
+        {
+          "id": "ext-top-3",
+          "from": "v-2-0",
+          "to": "v-3-0",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 2800
+        },
+        {
+          "id": "ext-bottom-3",
+          "from": "v-2-3",
+          "to": "v-3-3",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 2800
+        },
+        {
+          "id": "ext-left-1",
+          "from": "v-0-0",
+          "to": "v-0-1",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 2800
+        },
+        {
+          "id": "ext-right-1",
+          "from": "v-3-0",
+          "to": "v-3-1",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 2800
+        },
+        {
+          "id": "ext-left-2",
+          "from": "v-0-1",
+          "to": "v-0-2",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 2800
+        },
+        {
+          "id": "ext-right-2",
+          "from": "v-3-1",
+          "to": "v-3-2",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 2800
+        },
+        {
+          "id": "ext-left-3",
+          "from": "v-0-2",
+          "to": "v-0-3",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 2800
+        },
+        {
+          "id": "ext-right-3",
+          "from": "v-3-2",
+          "to": "v-3-3",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 2800
+        },
+        {
+          "id": "bearing-x4200-1",
+          "from": "v-1-0",
+          "to": "v-1-1",
+          "kind": "INTERIOR_BEARING",
+          "thicknessMm": 250,
+          "heightMm": 2800
+        },
+        {
+          "id": "monolithic-x8200-1",
+          "from": "v-2-0",
+          "to": "v-2-1",
+          "kind": "MONOLITHIC_WALL",
+          "thicknessMm": 200,
+          "heightMm": 2800
+        },
+        {
+          "id": "bearing-x4200-2",
+          "from": "v-1-1",
+          "to": "v-1-2",
+          "kind": "INTERIOR_BEARING",
+          "thicknessMm": 250,
+          "heightMm": 2800
+        },
+        {
+          "id": "monolithic-x8200-2",
+          "from": "v-2-1",
+          "to": "v-2-2",
+          "kind": "MONOLITHIC_WALL",
+          "thicknessMm": 200,
+          "heightMm": 2800
+        },
+        {
+          "id": "bearing-x4200-3",
+          "from": "v-1-2",
+          "to": "v-1-3",
+          "kind": "INTERIOR_BEARING",
+          "thicknessMm": 250,
+          "heightMm": 2800
+        },
+        {
+          "id": "monolithic-x8200-3",
+          "from": "v-2-2",
+          "to": "v-2-3",
+          "kind": "MONOLITHIC_WALL",
+          "thicknessMm": 200,
+          "heightMm": 2800
+        },
+        {
+          "id": "partition-y3600-1",
+          "from": "v-0-1",
+          "to": "v-1-1",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 2800
+        },
+        {
+          "id": "partition-y6200-1",
+          "from": "v-0-2",
+          "to": "v-1-2",
+          "kind": "PARTITION",
+          "thicknessMm": 100,
+          "heightMm": 2800
+        },
+        {
+          "id": "partition-y3600-2",
+          "from": "v-1-1",
+          "to": "v-2-1",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 2800
+        },
+        {
+          "id": "partition-y6200-2",
+          "from": "v-1-2",
+          "to": "v-2-2",
+          "kind": "PARTITION",
+          "thicknessMm": 100,
+          "heightMm": 2800
+        },
+        {
+          "id": "partition-y3600-3",
+          "from": "v-2-1",
+          "to": "v-3-1",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 2800
+        },
+        {
+          "id": "partition-y6200-3",
+          "from": "v-2-2",
+          "to": "v-3-2",
+          "kind": "PARTITION",
+          "thicknessMm": 100,
+          "heightMm": 2800
+        }
+      ],
+      "openings": [
+        {
+          "id": "win-living",
+          "type": "WINDOW",
+          "wallId": "ext-top-1",
+          "offsetMm": 1150,
+          "widthMm": 1800,
+          "heightMm": 1500,
+          "bottomMm": 850
+        },
+        {
+          "id": "win-kitchen",
+          "type": "WINDOW",
+          "wallId": "ext-top-2",
+          "offsetMm": 1100,
+          "widthMm": 1600,
+          "heightMm": 1400,
+          "bottomMm": 900
+        },
+        {
+          "id": "win-bedroom-1",
+          "type": "WINDOW",
+          "wallId": "ext-top-3",
+          "offsetMm": 850,
+          "widthMm": 1800,
+          "heightMm": 1500,
+          "bottomMm": 850
+        },
+        {
+          "id": "win-bedroom-2",
+          "type": "WINDOW",
+          "wallId": "ext-right-2",
+          "offsetMm": 600,
+          "widthMm": 1600,
+          "heightMm": 1400,
+          "bottomMm": 900
+        },
+        {
+          "id": "win-office-left",
+          "type": "WINDOW",
+          "wallId": "ext-left-3",
+          "offsetMm": 600,
+          "widthMm": 1400,
+          "heightMm": 1300,
+          "bottomMm": 950
+        },
+        {
+          "id": "win-office-bottom",
+          "type": "WINDOW",
+          "wallId": "ext-bottom-1",
+          "offsetMm": 1200,
+          "widthMm": 1700,
+          "heightMm": 1450,
+          "bottomMm": 900
+        },
+        {
+          "id": "win-utility-bottom",
+          "type": "WINDOW",
+          "wallId": "ext-bottom-2",
+          "offsetMm": 1050,
+          "widthMm": 1500,
+          "heightMm": 1200,
+          "bottomMm": 1100
+        },
+        {
+          "id": "door-entry",
+          "type": "DOOR",
+          "wallId": "ext-bottom-3",
+          "offsetMm": 1250,
+          "widthMm": 1100,
+          "heightMm": 2300,
+          "bottomMm": 0,
+          "swing": {
+            "hinge": "RIGHT",
+            "direction": "IN"
+          }
+        },
+        {
+          "id": "door-living-kitchen",
+          "type": "DOOR",
+          "wallId": "bearing-x4200-1",
+          "offsetMm": 1350,
+          "widthMm": 900,
+          "heightMm": 2200,
+          "bottomMm": 0,
+          "swing": {
+            "hinge": "LEFT",
+            "direction": "IN"
+          }
+        },
+        {
+          "id": "door-kitchen-bed1",
+          "type": "DOOR",
+          "wallId": "monolithic-x8200-1",
+          "offsetMm": 1400,
+          "widthMm": 900,
+          "heightMm": 2200,
+          "bottomMm": 0,
+          "swing": {
+            "hinge": "RIGHT",
+            "direction": "IN"
+          }
+        },
+        {
+          "id": "door-living-hall",
+          "type": "DOOR",
+          "wallId": "partition-y3600-1",
+          "offsetMm": 1550,
+          "widthMm": 900,
+          "heightMm": 2200,
+          "bottomMm": 0,
+          "swing": {
+            "hinge": "LEFT",
+            "direction": "IN"
+          }
+        },
+        {
+          "id": "door-kitchen-bath",
+          "type": "DOOR",
+          "wallId": "partition-y3600-2",
+          "offsetMm": 1450,
+          "widthMm": 800,
+          "heightMm": 2100,
+          "bottomMm": 0,
+          "swing": {
+            "hinge": "RIGHT",
+            "direction": "IN"
+          }
+        },
+        {
+          "id": "door-bed1-bed2",
+          "type": "DOOR",
+          "wallId": "partition-y3600-3",
+          "offsetMm": 1450,
+          "widthMm": 900,
+          "heightMm": 2200,
+          "bottomMm": 0,
+          "swing": {
+            "hinge": "LEFT",
+            "direction": "IN"
+          }
+        },
+        {
+          "id": "door-hall-bath",
+          "type": "DOOR",
+          "wallId": "bearing-x4200-2",
+          "offsetMm": 850,
+          "widthMm": 800,
+          "heightMm": 2100,
+          "bottomMm": 0,
+          "swing": {
+            "hinge": "RIGHT",
+            "direction": "IN"
+          }
+        },
+        {
+          "id": "door-bath-bed2",
+          "type": "DOOR",
+          "wallId": "monolithic-x8200-2",
+          "offsetMm": 850,
+          "widthMm": 800,
+          "heightMm": 2100,
+          "bottomMm": 0,
+          "swing": {
+            "hinge": "LEFT",
+            "direction": "IN"
+          }
+        },
+        {
+          "id": "door-hall-office",
+          "type": "DOOR",
+          "wallId": "partition-y6200-1",
+          "offsetMm": 1550,
+          "widthMm": 900,
+          "heightMm": 2200,
+          "bottomMm": 0,
+          "swing": {
+            "hinge": "RIGHT",
+            "direction": "IN"
+          }
+        },
+        {
+          "id": "door-bath-utility",
+          "type": "DOOR",
+          "wallId": "partition-y6200-2",
+          "offsetMm": 1450,
+          "widthMm": 800,
+          "heightMm": 2100,
+          "bottomMm": 0,
+          "swing": {
+            "hinge": "LEFT",
+            "direction": "IN"
+          }
+        },
+        {
+          "id": "door-bed2-entry",
+          "type": "DOOR",
+          "wallId": "partition-y6200-3",
+          "offsetMm": 1450,
+          "widthMm": 900,
+          "heightMm": 2200,
+          "bottomMm": 0,
+          "swing": {
+            "hinge": "RIGHT",
+            "direction": "IN"
+          }
+        },
+        {
+          "id": "door-office-utility",
+          "type": "DOOR",
+          "wallId": "bearing-x4200-3",
+          "offsetMm": 900,
+          "widthMm": 800,
+          "heightMm": 2100,
+          "bottomMm": 0,
+          "swing": {
+            "hinge": "LEFT",
+            "direction": "IN"
+          }
+        },
+        {
+          "id": "door-utility-entry",
+          "type": "DOOR",
+          "wallId": "monolithic-x8200-3",
+          "offsetMm": 900,
+          "widthMm": 800,
+          "heightMm": 2100,
+          "bottomMm": 0,
+          "swing": {
+            "hinge": "RIGHT",
+            "direction": "IN"
+          }
+        }
+      ],
+      "rooms": [
+        {
+          "id": "room-living",
+          "name": "Living Room",
+          "ceilingHeightMm": 2800,
+          "floorPolygon": [
+            {
+              "x": 150,
+              "y": 150
+            },
+            {
+              "x": 4075,
+              "y": 150
+            },
+            {
+              "x": 4075,
+              "y": 3540
+            },
+            {
+              "x": 150,
+              "y": 3540
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "ext-top-1"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "bearing-x4200-1"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "partition-y3600-1"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "ext-left-1"
+            }
+          ]
+        },
+        {
+          "id": "room-kitchen",
+          "name": "Kitchen",
+          "ceilingHeightMm": 2800,
+          "floorPolygon": [
+            {
+              "x": 4325,
+              "y": 150
+            },
+            {
+              "x": 8100,
+              "y": 150
+            },
+            {
+              "x": 8100,
+              "y": 3540
+            },
+            {
+              "x": 4325,
+              "y": 3540
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "ext-top-2"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "monolithic-x8200-1"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "partition-y3600-2"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "bearing-x4200-1"
+            }
+          ]
+        },
+        {
+          "id": "room-bedroom-1",
+          "name": "Bedroom 1",
+          "ceilingHeightMm": 2800,
+          "floorPolygon": [
+            {
+              "x": 8300,
+              "y": 150
+            },
+            {
+              "x": 11850,
+              "y": 150
+            },
+            {
+              "x": 11850,
+              "y": 3540
+            },
+            {
+              "x": 8300,
+              "y": 3540
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "ext-top-3"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "ext-right-1"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "partition-y3600-3"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "monolithic-x8200-1"
+            }
+          ]
+        },
+        {
+          "id": "room-hall",
+          "name": "Hall",
+          "ceilingHeightMm": 2800,
+          "floorPolygon": [
+            {
+              "x": 150,
+              "y": 3660
+            },
+            {
+              "x": 4075,
+              "y": 3660
+            },
+            {
+              "x": 4075,
+              "y": 6150
+            },
+            {
+              "x": 150,
+              "y": 6150
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "partition-y3600-1"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "bearing-x4200-2"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "partition-y6200-1"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "ext-left-2"
+            }
+          ]
+        },
+        {
+          "id": "room-bathroom",
+          "name": "Bathroom",
+          "ceilingHeightMm": 2800,
+          "floorPolygon": [
+            {
+              "x": 4325,
+              "y": 3660
+            },
+            {
+              "x": 8100,
+              "y": 3660
+            },
+            {
+              "x": 8100,
+              "y": 6150
+            },
+            {
+              "x": 4325,
+              "y": 6150
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "partition-y3600-2"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "monolithic-x8200-2"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "partition-y6200-2"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "bearing-x4200-2"
+            }
+          ]
+        },
+        {
+          "id": "room-bedroom-2",
+          "name": "Bedroom 2",
+          "ceilingHeightMm": 2800,
+          "floorPolygon": [
+            {
+              "x": 8300,
+              "y": 3660
+            },
+            {
+              "x": 11850,
+              "y": 3660
+            },
+            {
+              "x": 11850,
+              "y": 6150
+            },
+            {
+              "x": 8300,
+              "y": 6150
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "partition-y3600-3"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "ext-right-2"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "partition-y6200-3"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "monolithic-x8200-2"
+            }
+          ]
+        },
+        {
+          "id": "room-office",
+          "name": "Office",
+          "ceilingHeightMm": 2800,
+          "floorPolygon": [
+            {
+              "x": 150,
+              "y": 6250
+            },
+            {
+              "x": 4075,
+              "y": 6250
+            },
+            {
+              "x": 4075,
+              "y": 8850
+            },
+            {
+              "x": 150,
+              "y": 8850
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "partition-y6200-1"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "bearing-x4200-3"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "ext-bottom-1"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "ext-left-3"
+            }
+          ]
+        },
+        {
+          "id": "room-utility",
+          "name": "Utility",
+          "ceilingHeightMm": 2800,
+          "floorPolygon": [
+            {
+              "x": 4325,
+              "y": 6250
+            },
+            {
+              "x": 8100,
+              "y": 6250
+            },
+            {
+              "x": 8100,
+              "y": 8850
+            },
+            {
+              "x": 4325,
+              "y": 8850
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "partition-y6200-2"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "monolithic-x8200-3"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "ext-bottom-2"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "bearing-x4200-3"
+            }
+          ]
+        },
+        {
+          "id": "room-entry",
+          "name": "Entry / Foyer",
+          "ceilingHeightMm": 2800,
+          "floorPolygon": [
+            {
+              "x": 8300,
+              "y": 6250
+            },
+            {
+              "x": 11850,
+              "y": 6250
+            },
+            {
+              "x": 11850,
+              "y": 8850
+            },
+            {
+              "x": 8300,
+              "y": 8850
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "partition-y6200-3"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "ext-right-3"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "ext-bottom-3"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "monolithic-x8200-3"
+            }
+          ]
+        }
+      ],
+      "structural": {
+        "columns": [
+          {
+            "id": "column-bathroom",
+            "roomId": "room-bathroom",
+            "position": {
+              "x": 6200,
+              "y": 5000
+            },
+            "widthMm": 400,
+            "depthMm": 400,
+            "heightMm": 2800
+          },
+          {
+            "id": "column-entry",
+            "roomId": "room-entry",
+            "position": {
+              "x": 10300,
+              "y": 7600
+            },
+            "widthMm": 350,
+            "depthMm": 500,
+            "heightMm": 2800
+          }
+        ],
+        "beams": [
+          {
+            "id": "beam-bathroom",
+            "roomId": "room-bathroom",
+            "start": {
+              "x": 4700,
+              "y": 5000
+            },
+            "end": {
+              "x": 7700,
+              "y": 5000
+            },
+            "widthMm": 300,
+            "depthMm": 450,
+            "bottomElevationMm": 2350,
+            "topElevationMm": 2800
+          },
+          {
+            "id": "beam-entry",
+            "roomId": "room-entry",
+            "start": {
+              "x": 8600,
+              "y": 7600
+            },
+            "end": {
+              "x": 11500,
+              "y": 7600
+            },
+            "widthMm": 300,
+            "depthMm": 500,
+            "bottomElevationMm": 2300,
+            "topElevationMm": 2800
+          }
+        ]
+      },
+      "slab": {
+        "id": "slab-floor-1",
+        "thicknessMm": 180,
+        "polygon": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 12000,
+            "y": 0
+          },
+          {
+            "x": 12000,
+            "y": 9000
+          },
+          {
+            "x": 0,
+            "y": 9000
+          }
+        ]
+      }
+    }
+  ],
+  "demoExpectedMetrics": {
+    "rooms": [
+      {
+        "roomId": "room-living",
+        "grossFloorAreaM2": 13.3057,
+        "structuralFootprintAreaM2": 0,
+        "netFloorFinishAreaM2": 13.3057,
+        "ceilingAreaM2": 13.3057,
+        "perimeterM": 14.63,
+        "baseboardLengthM": 12.83,
+        "wallGrossAreaM2": 40.964,
+        "openingsAreaM2": 6.66,
+        "wallNetFinishAreaM2": 34.304,
+        "doorsCount": 2,
+        "doorsAreaM2": 3.96,
+        "windowsCount": 1,
+        "windowsAreaM2": 2.7,
+        "wallSurfaces": [
+          {
+            "wallId": "ext-top-1",
+            "finishLengthM": 3.925,
+            "grossAreaM2": 10.99,
+            "openingsAreaM2": 2.7,
+            "netFinishAreaM2": 8.29
+          },
+          {
+            "wallId": "bearing-x4200-1",
+            "finishLengthM": 3.39,
+            "grossAreaM2": 9.492,
+            "openingsAreaM2": 1.98,
+            "netFinishAreaM2": 7.512
+          },
+          {
+            "wallId": "partition-y3600-1",
+            "finishLengthM": 3.925,
+            "grossAreaM2": 10.99,
+            "openingsAreaM2": 1.98,
+            "netFinishAreaM2": 9.01
+          },
+          {
+            "wallId": "ext-left-1",
+            "finishLengthM": 3.39,
+            "grossAreaM2": 9.492,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 9.492
+          }
+        ]
+      },
+      {
+        "roomId": "room-kitchen",
+        "grossFloorAreaM2": 12.7973,
+        "structuralFootprintAreaM2": 0,
+        "netFloorFinishAreaM2": 12.7973,
+        "ceilingAreaM2": 12.7973,
+        "perimeterM": 14.33,
+        "baseboardLengthM": 11.73,
+        "wallGrossAreaM2": 40.124,
+        "openingsAreaM2": 7.88,
+        "wallNetFinishAreaM2": 32.244,
+        "doorsCount": 3,
+        "doorsAreaM2": 5.64,
+        "windowsCount": 1,
+        "windowsAreaM2": 2.24,
+        "wallSurfaces": [
+          {
+            "wallId": "ext-top-2",
+            "finishLengthM": 3.775,
+            "grossAreaM2": 10.57,
+            "openingsAreaM2": 2.24,
+            "netFinishAreaM2": 8.33
+          },
+          {
+            "wallId": "monolithic-x8200-1",
+            "finishLengthM": 3.39,
+            "grossAreaM2": 9.492,
+            "openingsAreaM2": 1.98,
+            "netFinishAreaM2": 7.512
+          },
+          {
+            "wallId": "partition-y3600-2",
+            "finishLengthM": 3.775,
+            "grossAreaM2": 10.57,
+            "openingsAreaM2": 1.68,
+            "netFinishAreaM2": 8.89
+          },
+          {
+            "wallId": "bearing-x4200-1",
+            "finishLengthM": 3.39,
+            "grossAreaM2": 9.492,
+            "openingsAreaM2": 1.98,
+            "netFinishAreaM2": 7.512
+          }
+        ]
+      },
+      {
+        "roomId": "room-bedroom-1",
+        "grossFloorAreaM2": 12.0345,
+        "structuralFootprintAreaM2": 0,
+        "netFloorFinishAreaM2": 12.0345,
+        "ceilingAreaM2": 12.0345,
+        "perimeterM": 13.88,
+        "baseboardLengthM": 12.08,
+        "wallGrossAreaM2": 38.864,
+        "openingsAreaM2": 6.66,
+        "wallNetFinishAreaM2": 32.204,
+        "doorsCount": 2,
+        "doorsAreaM2": 3.96,
+        "windowsCount": 1,
+        "windowsAreaM2": 2.7,
+        "wallSurfaces": [
+          {
+            "wallId": "ext-top-3",
+            "finishLengthM": 3.55,
+            "grossAreaM2": 9.94,
+            "openingsAreaM2": 2.7,
+            "netFinishAreaM2": 7.24
+          },
+          {
+            "wallId": "ext-right-1",
+            "finishLengthM": 3.39,
+            "grossAreaM2": 9.492,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 9.492
+          },
+          {
+            "wallId": "partition-y3600-3",
+            "finishLengthM": 3.55,
+            "grossAreaM2": 9.94,
+            "openingsAreaM2": 1.98,
+            "netFinishAreaM2": 7.96
+          },
+          {
+            "wallId": "monolithic-x8200-1",
+            "finishLengthM": 3.39,
+            "grossAreaM2": 9.492,
+            "openingsAreaM2": 1.98,
+            "netFinishAreaM2": 7.512
+          }
+        ]
+      },
+      {
+        "roomId": "room-hall",
+        "grossFloorAreaM2": 9.7733,
+        "structuralFootprintAreaM2": 0,
+        "netFloorFinishAreaM2": 9.7733,
+        "ceilingAreaM2": 9.7733,
+        "perimeterM": 12.83,
+        "baseboardLengthM": 10.23,
+        "wallGrossAreaM2": 35.924,
+        "openingsAreaM2": 5.64,
+        "wallNetFinishAreaM2": 30.284,
+        "doorsCount": 3,
+        "doorsAreaM2": 5.64,
+        "windowsCount": 0,
+        "windowsAreaM2": 0,
+        "wallSurfaces": [
+          {
+            "wallId": "partition-y3600-1",
+            "finishLengthM": 3.925,
+            "grossAreaM2": 10.99,
+            "openingsAreaM2": 1.98,
+            "netFinishAreaM2": 9.01
+          },
+          {
+            "wallId": "bearing-x4200-2",
+            "finishLengthM": 2.49,
+            "grossAreaM2": 6.972,
+            "openingsAreaM2": 1.68,
+            "netFinishAreaM2": 5.292
+          },
+          {
+            "wallId": "partition-y6200-1",
+            "finishLengthM": 3.925,
+            "grossAreaM2": 10.99,
+            "openingsAreaM2": 1.98,
+            "netFinishAreaM2": 9.01
+          },
+          {
+            "wallId": "ext-left-2",
+            "finishLengthM": 2.49,
+            "grossAreaM2": 6.972,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 6.972
+          }
+        ]
+      },
+      {
+        "roomId": "room-bathroom",
+        "grossFloorAreaM2": 9.3997,
+        "structuralFootprintAreaM2": 0.16,
+        "netFloorFinishAreaM2": 9.2397,
+        "ceilingAreaM2": 9.3997,
+        "perimeterM": 12.53,
+        "baseboardLengthM": 9.33,
+        "wallGrossAreaM2": 35.084,
+        "openingsAreaM2": 6.72,
+        "wallNetFinishAreaM2": 28.364,
+        "doorsCount": 4,
+        "doorsAreaM2": 6.72,
+        "windowsCount": 0,
+        "windowsAreaM2": 0,
+        "wallSurfaces": [
+          {
+            "wallId": "partition-y3600-2",
+            "finishLengthM": 3.775,
+            "grossAreaM2": 10.57,
+            "openingsAreaM2": 1.68,
+            "netFinishAreaM2": 8.89
+          },
+          {
+            "wallId": "monolithic-x8200-2",
+            "finishLengthM": 2.49,
+            "grossAreaM2": 6.972,
+            "openingsAreaM2": 1.68,
+            "netFinishAreaM2": 5.292
+          },
+          {
+            "wallId": "partition-y6200-2",
+            "finishLengthM": 3.775,
+            "grossAreaM2": 10.57,
+            "openingsAreaM2": 1.68,
+            "netFinishAreaM2": 8.89
+          },
+          {
+            "wallId": "bearing-x4200-2",
+            "finishLengthM": 2.49,
+            "grossAreaM2": 6.972,
+            "openingsAreaM2": 1.68,
+            "netFinishAreaM2": 5.292
+          }
+        ]
+      },
+      {
+        "roomId": "room-bedroom-2",
+        "grossFloorAreaM2": 8.8395,
+        "structuralFootprintAreaM2": 0,
+        "netFloorFinishAreaM2": 8.8395,
+        "ceilingAreaM2": 8.8395,
+        "perimeterM": 12.08,
+        "baseboardLengthM": 9.48,
+        "wallGrossAreaM2": 33.824,
+        "openingsAreaM2": 7.88,
+        "wallNetFinishAreaM2": 25.944,
+        "doorsCount": 3,
+        "doorsAreaM2": 5.64,
+        "windowsCount": 1,
+        "windowsAreaM2": 2.24,
+        "wallSurfaces": [
+          {
+            "wallId": "partition-y3600-3",
+            "finishLengthM": 3.55,
+            "grossAreaM2": 9.94,
+            "openingsAreaM2": 1.98,
+            "netFinishAreaM2": 7.96
+          },
+          {
+            "wallId": "ext-right-2",
+            "finishLengthM": 2.49,
+            "grossAreaM2": 6.972,
+            "openingsAreaM2": 2.24,
+            "netFinishAreaM2": 4.732
+          },
+          {
+            "wallId": "partition-y6200-3",
+            "finishLengthM": 3.55,
+            "grossAreaM2": 9.94,
+            "openingsAreaM2": 1.98,
+            "netFinishAreaM2": 7.96
+          },
+          {
+            "wallId": "monolithic-x8200-2",
+            "finishLengthM": 2.49,
+            "grossAreaM2": 6.972,
+            "openingsAreaM2": 1.68,
+            "netFinishAreaM2": 5.292
+          }
+        ]
+      },
+      {
+        "roomId": "room-office",
+        "grossFloorAreaM2": 10.205,
+        "structuralFootprintAreaM2": 0,
+        "netFloorFinishAreaM2": 10.205,
+        "ceilingAreaM2": 10.205,
+        "perimeterM": 13.05,
+        "baseboardLengthM": 11.35,
+        "wallGrossAreaM2": 36.54,
+        "openingsAreaM2": 7.945,
+        "wallNetFinishAreaM2": 28.595,
+        "doorsCount": 2,
+        "doorsAreaM2": 3.66,
+        "windowsCount": 2,
+        "windowsAreaM2": 4.285,
+        "wallSurfaces": [
+          {
+            "wallId": "partition-y6200-1",
+            "finishLengthM": 3.925,
+            "grossAreaM2": 10.99,
+            "openingsAreaM2": 1.98,
+            "netFinishAreaM2": 9.01
+          },
+          {
+            "wallId": "bearing-x4200-3",
+            "finishLengthM": 2.6,
+            "grossAreaM2": 7.28,
+            "openingsAreaM2": 1.68,
+            "netFinishAreaM2": 5.6
+          },
+          {
+            "wallId": "ext-bottom-1",
+            "finishLengthM": 3.925,
+            "grossAreaM2": 10.99,
+            "openingsAreaM2": 2.465,
+            "netFinishAreaM2": 8.525
+          },
+          {
+            "wallId": "ext-left-3",
+            "finishLengthM": 2.6,
+            "grossAreaM2": 7.28,
+            "openingsAreaM2": 1.82,
+            "netFinishAreaM2": 5.46
+          }
+        ]
+      },
+      {
+        "roomId": "room-utility",
+        "grossFloorAreaM2": 9.815,
+        "structuralFootprintAreaM2": 0,
+        "netFloorFinishAreaM2": 9.815,
+        "ceilingAreaM2": 9.815,
+        "perimeterM": 12.75,
+        "baseboardLengthM": 10.35,
+        "wallGrossAreaM2": 35.7,
+        "openingsAreaM2": 6.84,
+        "wallNetFinishAreaM2": 28.86,
+        "doorsCount": 3,
+        "doorsAreaM2": 5.04,
+        "windowsCount": 1,
+        "windowsAreaM2": 1.8,
+        "wallSurfaces": [
+          {
+            "wallId": "partition-y6200-2",
+            "finishLengthM": 3.775,
+            "grossAreaM2": 10.57,
+            "openingsAreaM2": 1.68,
+            "netFinishAreaM2": 8.89
+          },
+          {
+            "wallId": "monolithic-x8200-3",
+            "finishLengthM": 2.6,
+            "grossAreaM2": 7.28,
+            "openingsAreaM2": 1.68,
+            "netFinishAreaM2": 5.6
+          },
+          {
+            "wallId": "ext-bottom-2",
+            "finishLengthM": 3.775,
+            "grossAreaM2": 10.57,
+            "openingsAreaM2": 1.8,
+            "netFinishAreaM2": 8.77
+          },
+          {
+            "wallId": "bearing-x4200-3",
+            "finishLengthM": 2.6,
+            "grossAreaM2": 7.28,
+            "openingsAreaM2": 1.68,
+            "netFinishAreaM2": 5.6
+          }
+        ]
+      },
+      {
+        "roomId": "room-entry",
+        "grossFloorAreaM2": 9.23,
+        "structuralFootprintAreaM2": 0.175,
+        "netFloorFinishAreaM2": 9.055,
+        "ceilingAreaM2": 9.23,
+        "perimeterM": 12.3,
+        "baseboardLengthM": 9.5,
+        "wallGrossAreaM2": 34.44,
+        "openingsAreaM2": 6.19,
+        "wallNetFinishAreaM2": 28.25,
+        "doorsCount": 3,
+        "doorsAreaM2": 6.19,
+        "windowsCount": 0,
+        "windowsAreaM2": 0,
+        "wallSurfaces": [
+          {
+            "wallId": "partition-y6200-3",
+            "finishLengthM": 3.55,
+            "grossAreaM2": 9.94,
+            "openingsAreaM2": 1.98,
+            "netFinishAreaM2": 7.96
+          },
+          {
+            "wallId": "ext-right-3",
+            "finishLengthM": 2.6,
+            "grossAreaM2": 7.28,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 7.28
+          },
+          {
+            "wallId": "ext-bottom-3",
+            "finishLengthM": 3.55,
+            "grossAreaM2": 9.94,
+            "openingsAreaM2": 2.53,
+            "netFinishAreaM2": 7.41
+          },
+          {
+            "wallId": "monolithic-x8200-3",
+            "finishLengthM": 2.6,
+            "grossAreaM2": 7.28,
+            "openingsAreaM2": 1.68,
+            "netFinishAreaM2": 5.6
+          }
+        ]
+      }
+    ],
+    "structuralWalls": [
+      {
+        "wallId": "ext-top-1",
+        "centerlineLengthM": 4.2,
+        "grossVolumeM3": 3.528,
+        "openingVolumeM3": 0.81,
+        "netVolumeM3": 2.718
+      },
+      {
+        "wallId": "ext-bottom-1",
+        "centerlineLengthM": 4.2,
+        "grossVolumeM3": 3.528,
+        "openingVolumeM3": 0.7395,
+        "netVolumeM3": 2.7885
+      },
+      {
+        "wallId": "ext-top-2",
+        "centerlineLengthM": 4.0,
+        "grossVolumeM3": 3.36,
+        "openingVolumeM3": 0.672,
+        "netVolumeM3": 2.688
+      },
+      {
+        "wallId": "ext-bottom-2",
+        "centerlineLengthM": 4.0,
+        "grossVolumeM3": 3.36,
+        "openingVolumeM3": 0.54,
+        "netVolumeM3": 2.82
+      },
+      {
+        "wallId": "ext-top-3",
+        "centerlineLengthM": 3.8,
+        "grossVolumeM3": 3.192,
+        "openingVolumeM3": 0.81,
+        "netVolumeM3": 2.382
+      },
+      {
+        "wallId": "ext-bottom-3",
+        "centerlineLengthM": 3.8,
+        "grossVolumeM3": 3.192,
+        "openingVolumeM3": 0.759,
+        "netVolumeM3": 2.433
+      },
+      {
+        "wallId": "ext-left-1",
+        "centerlineLengthM": 3.6,
+        "grossVolumeM3": 3.024,
+        "openingVolumeM3": 0,
+        "netVolumeM3": 3.024
+      },
+      {
+        "wallId": "ext-right-1",
+        "centerlineLengthM": 3.6,
+        "grossVolumeM3": 3.024,
+        "openingVolumeM3": 0,
+        "netVolumeM3": 3.024
+      },
+      {
+        "wallId": "ext-left-2",
+        "centerlineLengthM": 2.6,
+        "grossVolumeM3": 2.184,
+        "openingVolumeM3": 0,
+        "netVolumeM3": 2.184
+      },
+      {
+        "wallId": "ext-right-2",
+        "centerlineLengthM": 2.6,
+        "grossVolumeM3": 2.184,
+        "openingVolumeM3": 0.672,
+        "netVolumeM3": 1.512
+      },
+      {
+        "wallId": "ext-left-3",
+        "centerlineLengthM": 2.8,
+        "grossVolumeM3": 2.352,
+        "openingVolumeM3": 0.546,
+        "netVolumeM3": 1.806
+      },
+      {
+        "wallId": "ext-right-3",
+        "centerlineLengthM": 2.8,
+        "grossVolumeM3": 2.352,
+        "openingVolumeM3": 0,
+        "netVolumeM3": 2.352
+      },
+      {
+        "wallId": "bearing-x4200-1",
+        "centerlineLengthM": 3.6,
+        "grossVolumeM3": 2.52,
+        "openingVolumeM3": 0.495,
+        "netVolumeM3": 2.025
+      },
+      {
+        "wallId": "monolithic-x8200-1",
+        "centerlineLengthM": 3.6,
+        "grossVolumeM3": 2.016,
+        "openingVolumeM3": 0.396,
+        "netVolumeM3": 1.62
+      },
+      {
+        "wallId": "bearing-x4200-2",
+        "centerlineLengthM": 2.6,
+        "grossVolumeM3": 1.82,
+        "openingVolumeM3": 0.42,
+        "netVolumeM3": 1.4
+      },
+      {
+        "wallId": "monolithic-x8200-2",
+        "centerlineLengthM": 2.6,
+        "grossVolumeM3": 1.456,
+        "openingVolumeM3": 0.336,
+        "netVolumeM3": 1.12
+      },
+      {
+        "wallId": "bearing-x4200-3",
+        "centerlineLengthM": 2.8,
+        "grossVolumeM3": 1.96,
+        "openingVolumeM3": 0.42,
+        "netVolumeM3": 1.54
+      },
+      {
+        "wallId": "monolithic-x8200-3",
+        "centerlineLengthM": 2.8,
+        "grossVolumeM3": 1.568,
+        "openingVolumeM3": 0.336,
+        "netVolumeM3": 1.232
+      },
+      {
+        "wallId": "partition-y3600-1",
+        "centerlineLengthM": 4.2,
+        "grossVolumeM3": 1.4112,
+        "openingVolumeM3": 0.2376,
+        "netVolumeM3": 1.1736
+      },
+      {
+        "wallId": "partition-y6200-1",
+        "centerlineLengthM": 4.2,
+        "grossVolumeM3": 1.176,
+        "openingVolumeM3": 0.198,
+        "netVolumeM3": 0.978
+      },
+      {
+        "wallId": "partition-y3600-2",
+        "centerlineLengthM": 4.0,
+        "grossVolumeM3": 1.344,
+        "openingVolumeM3": 0.2016,
+        "netVolumeM3": 1.1424
+      },
+      {
+        "wallId": "partition-y6200-2",
+        "centerlineLengthM": 4.0,
+        "grossVolumeM3": 1.12,
+        "openingVolumeM3": 0.168,
+        "netVolumeM3": 0.952
+      },
+      {
+        "wallId": "partition-y3600-3",
+        "centerlineLengthM": 3.8,
+        "grossVolumeM3": 1.2768,
+        "openingVolumeM3": 0.2376,
+        "netVolumeM3": 1.0392
+      },
+      {
+        "wallId": "partition-y6200-3",
+        "centerlineLengthM": 3.8,
+        "grossVolumeM3": 1.064,
+        "openingVolumeM3": 0.198,
+        "netVolumeM3": 0.866
+      }
+    ],
+    "columns": [
+      {
+        "columnId": "column-bathroom",
+        "volumeM3": 0.448
+      },
+      {
+        "columnId": "column-entry",
+        "volumeM3": 0.49
+      }
+    ],
+    "beams": [
+      {
+        "beamId": "beam-bathroom",
+        "lengthM": 3.0,
+        "volumeM3": 0.405
+      },
+      {
+        "beamId": "beam-entry",
+        "lengthM": 2.9,
+        "volumeM3": 0.435
+      }
+    ],
+    "slab": {
+      "areaM2": 108.0,
+      "volumeM3": 19.44
+    }
+  }
+}

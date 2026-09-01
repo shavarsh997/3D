@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
@@ -65,6 +66,12 @@ export function ProjectDetail({ project, revisions }: ProjectDetailProps) {
           </div>
         </dl>
       </section>
+      <Link
+        href={`/projects/${project.id}/3d`}
+        className="inline-flex h-10 items-center rounded-md bg-slate-900 px-4 text-sm font-medium text-white hover:bg-slate-700"
+      >
+        Open 3D view
+      </Link>
       <section className="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
         <div className="flex items-center justify-between gap-4">
           <div>

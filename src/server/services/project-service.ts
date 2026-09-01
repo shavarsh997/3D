@@ -30,7 +30,7 @@ export class ProjectService {
     return this.projects.create({
       ...input,
       ownerId: await this.users.ensureLocalOwner(),
-      scene: asSceneJson(emptyProjectScene()),
+      scene: emptyProjectScene(),
     });
   }
 

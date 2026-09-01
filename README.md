@@ -1,6 +1,6 @@
 # Apartment Projects — architecture foundation
 
-A deliberately small foundation for an apartment-planning product. It implements project CRUD and immutable scene revisions; it does **not** implement AI, a 2D/3D editor, rendering, materials, estimates, PDF generation, realtime collaboration, or workers.
+A foundation for an apartment-renovation planning product. It implements project CRUD, immutable scene revisions, JSON/JSONL import, a validated 3D apartment renderer, and deterministic quantities. AI, a 2D editor, pricing, materials catalogues, PDF generation, collaboration, and workers remain outside this milestone.
 
 ## Stack
 
@@ -45,6 +45,7 @@ src/app/                          pages and API Route Handlers
 src/components/ui/                small shadcn/ui-compatible primitives
 src/features/projects/            project UI only
 src/features/editor/              future editor Zustand state boundary
+src/features/three/               JSON/JSONL import, geometry compiler and Three renderer
 src/domain/scene/                 ProjectScene contracts, types and Zod schema
 src/domain/geometry/              pure geometry helpers
 src/server/repositories/          persistence access; the only path to Prisma
@@ -80,11 +81,12 @@ Deleting a project cascades to its revisions. The relation `Project.currentRevis
 {
   schemaVersion: 1,
   units: "mm",
+  project: { id: "project-id", name: "Apartment" },
   floors: []
 }
 ```
 
-It contains `FloorScene`, `Point2D`, `Wall`, `Door`, `Window`, `Room`, and `SceneObject`. Every spatial measurement is millimetres: coordinates, wall thickness/height, elevations, door/window sizes, and offsets. Screen pixels are not part of this model.
+The first 3D milestone represents a floor as a vertex graph: `vertices` hold `{ id, x, y }`, and every wall stores `from` and `to` vertex IDs rather than duplicate coordinates. Floors also hold `elevationMm`, `ceilingHeightMm`, and walls with positive `thicknessMm` and `heightMm`. Zod rejects missing vertex references and zero-length walls. Every spatial value is millimetres; screen pixels are never part of the model.
 
 This lets future modules independently consume the same scene:
 
@@ -96,7 +98,34 @@ ProjectScene → 2D editor
              → AI workflows
 ```
 
-The future 2D editor begins at `src/features/editor/scene-store.ts`; it has only `scene`, `selectedEntityId`, `isDirty`, and basic setters. Future 3D work can add an adapter implementing `SceneRenderer` in `src/domain/scene/contracts.ts`, then install Three.js dependencies when that work starts. AI should remain an independent consumer of a versioned `ProjectScene`, not a dependency of the editor or the core model.
+The future 2D editor begins at `src/features/editor/scene-store.ts`; it has only `scene`, `selectedEntityId`, `isDirty`, and basic setters. AI remains an independent consumer of a versioned `ProjectScene`, not a dependency of the editor or the core model.
+
+## 3D apartment and quantities
+
+Open `/3d-demo` and import a `.json` file or the first non-empty line from a `.jsonl` file. Use **Open complex renovation demo** or **Open corrected photo-plan** for included schema-v3 fixtures. A plan may use signed local coordinates; provenance and confidence fields from a reconstruction are accepted at import and deliberately excluded from the calculation model. The project route `/projects/:projectId/3d` renders the current revision.
+
+The renderer pipeline is deliberately one-way:
+
+```text
+ProjectScene JSON → Zod validation → normalizer → compileScene()
+→ CompiledScene → React Three Fiber renderer → selected domain entity
+```
+
+Schema v3 adds typed walls, doors/windows, room floor polygons and boundary edges, columns, beams and a slab. Wall geometry is split into rectangular segments above/below/beside openings—there is no CSG or solid wall behind an opening. The viewer can show or hide floors, ceilings, walls, doors, windows, columns, beams and labels. Each selectable entity exposes its domain dimensions; room selection provides finish quantities.
+
+`src/features/three/geometry/compileWall.ts` contains the geometry math. It makes render descriptors from a vertex lookup map, its centre, length, height, thickness and quaternion; JSX only renders those descriptors. Coordinates are converted once at this boundary:
+
+```text
+Project plan: X horizontal, Y vertical
+Three world:  X world X, Y height, Z depth
+project.x → world.x
+project.y → -world.z
+1000 mm → 1 world unit
+```
+
+The demo supports bounded overview rotate/pan/zoom, bounds-based Fit View, a pointer-lock walk mode using W/A/S/D, hover/click inspection and a development debug grid. Walk mode intentionally has no collision detection.
+
+Quantities are pure domain calculations in `src/domain/quantities/calculateProjectMetrics.ts`, independent of React and Three. They calculate room floor/ceiling/wall finishes, baseboard less door widths, physical doors/windows, structural-wall volumes less opening volumes, columns, beams and slabs. The supplied complex fixture has an integration test that compares the results with its independent `demoExpectedMetrics`; production code strips and never reads that field.
 
 ## Revision architecture
 

@@ -12,7 +12,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body>
+      <body suppressHydrationWarning>
         <header className="border-b border-slate-200 bg-white">
           <nav className="mx-auto flex max-w-5xl items-center gap-6 px-6 py-4">
             <Link href="/dashboard" className="font-semibold">
@@ -23,6 +23,12 @@ export default function RootLayout({
               className="text-sm text-slate-600 hover:text-slate-950"
             >
               Projects
+            </Link>
+            <Link
+              href="/3d-demo"
+              className="text-sm text-slate-600 hover:text-slate-950"
+            >
+              3D demo
             </Link>
           </nav>
         </header>

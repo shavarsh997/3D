@@ -1,0 +1,1970 @@
+{
+  "schemaVersion": 3,
+  "units": "mm",
+  "project": {
+    "id": "apartment-from-photo-001",
+    "name": "Apartment plan reconstructed from uploaded drawing"
+  },
+  "source": {
+    "type": "PHOTO_OF_FLOOR_PLAN",
+    "scalePrinted": "1:100",
+    "reconstructionStatus": "BEST_EFFORT",
+    "important": "Room dimensions/areas were read from the drawing where legible. Wall thicknesses, structural roles, opening sizes/positions and ceiling height are not fully dimensioned in the photo and require verification before engineering/construction use.",
+    "ceilingHeight": {
+      "valueMm": 3000,
+      "status": "INFERRED",
+      "needsVerification": true,
+      "note": "Cropped annotation at right appears to begin with h=3..., but the full value is not visible."
+    },
+    "wallAssumptions": {
+      "exteriorThicknessMm": 300,
+      "bearingCandidateThicknessMm": 200,
+      "partitionThicknessMm": 120,
+      "needsVerification": true
+    }
+  },
+  "floors": [
+    {
+      "id": "floor-1",
+      "name": "Floor 1",
+      "elevationMm": 0,
+      "ceilingHeightMm": 3000,
+      "vertices": [
+        {
+          "id": "room-6-v0",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "id": "room-6-v1",
+          "x": 5330,
+          "y": 0
+        },
+        {
+          "id": "room-6-v2",
+          "x": 5330,
+          "y": 4970
+        },
+        {
+          "id": "room-6-v3",
+          "x": 4050,
+          "y": 4970
+        },
+        {
+          "id": "room-6-v4",
+          "x": 4050,
+          "y": 4050
+        },
+        {
+          "id": "room-6-v5",
+          "x": 0,
+          "y": 4050
+        },
+        {
+          "id": "room-5-v0",
+          "x": 0,
+          "y": 4200
+        },
+        {
+          "id": "room-5-v1",
+          "x": 3900,
+          "y": 4200
+        },
+        {
+          "id": "room-5-v2",
+          "x": 3900,
+          "y": 7770
+        },
+        {
+          "id": "room-5-v3",
+          "x": 0,
+          "y": 7770
+        },
+        {
+          "id": "room-7-v0",
+          "x": 5630,
+          "y": -100
+        },
+        {
+          "id": "room-7-v1",
+          "x": 7640,
+          "y": -100
+        },
+        {
+          "id": "room-7-v2",
+          "x": 7640,
+          "y": -528
+        },
+        {
+          "id": "room-7-v3",
+          "x": 9650,
+          "y": -528
+        },
+        {
+          "id": "room-7-v4",
+          "x": 9650,
+          "y": 0
+        },
+        {
+          "id": "room-7-v5",
+          "x": 11080,
+          "y": 0
+        },
+        {
+          "id": "room-7-v6",
+          "x": 11080,
+          "y": 5750
+        },
+        {
+          "id": "room-7-v7",
+          "x": 5630,
+          "y": 5750
+        },
+        {
+          "id": "room-8-v0",
+          "x": 5200,
+          "y": -2100
+        },
+        {
+          "id": "room-8-v1",
+          "x": 8350,
+          "y": -2100
+        },
+        {
+          "id": "room-8-v2",
+          "x": 8350,
+          "y": -700
+        },
+        {
+          "id": "room-8-v3",
+          "x": 5200,
+          "y": -700
+        },
+        {
+          "id": "room-4-v0",
+          "x": 4200,
+          "y": 5120
+        },
+        {
+          "id": "room-4-v1",
+          "x": 5480,
+          "y": 5120
+        },
+        {
+          "id": "room-4-v2",
+          "x": 5480,
+          "y": 6200
+        },
+        {
+          "id": "room-4-v3",
+          "x": 7350,
+          "y": 6200
+        },
+        {
+          "id": "room-4-v4",
+          "x": 7350,
+          "y": 7650
+        },
+        {
+          "id": "room-4-v5",
+          "x": 5480,
+          "y": 7650
+        },
+        {
+          "id": "room-4-v6",
+          "x": 5480,
+          "y": 7800
+        },
+        {
+          "id": "room-4-v7",
+          "x": 4200,
+          "y": 7800
+        },
+        {
+          "id": "room-1-v0",
+          "x": 7500,
+          "y": 5900
+        },
+        {
+          "id": "room-1-v1",
+          "x": 9350,
+          "y": 5900
+        },
+        {
+          "id": "room-1-v2",
+          "x": 9350,
+          "y": 7670
+        },
+        {
+          "id": "room-1-v3",
+          "x": 7500,
+          "y": 7670
+        },
+        {
+          "id": "room-3-v0",
+          "x": 4900,
+          "y": 7950
+        },
+        {
+          "id": "room-3-v1",
+          "x": 7150,
+          "y": 7950
+        },
+        {
+          "id": "room-3-v2",
+          "x": 7150,
+          "y": 9550
+        },
+        {
+          "id": "room-3-v3",
+          "x": 4900,
+          "y": 9550
+        },
+        {
+          "id": "room-2-v0",
+          "x": 8000,
+          "y": 7900
+        },
+        {
+          "id": "room-2-v1",
+          "x": 9150,
+          "y": 7900
+        },
+        {
+          "id": "room-2-v2",
+          "x": 9150,
+          "y": 9500
+        },
+        {
+          "id": "room-2-v3",
+          "x": 8000,
+          "y": 9500
+        }
+      ],
+      "walls": [
+        {
+          "id": "room-6-wall-1",
+          "from": "room-6-v0",
+          "to": "room-6-v1",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-6-wall-2",
+          "from": "room-6-v1",
+          "to": "room-6-v2",
+          "kind": "INTERIOR_BEARING",
+          "thicknessMm": 200,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-6-wall-3",
+          "from": "room-6-v2",
+          "to": "room-6-v3",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-6-wall-4",
+          "from": "room-6-v3",
+          "to": "room-6-v4",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-6-wall-5",
+          "from": "room-6-v4",
+          "to": "room-6-v5",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-6-wall-6",
+          "from": "room-6-v5",
+          "to": "room-6-v0",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-5-wall-1",
+          "from": "room-5-v0",
+          "to": "room-5-v1",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-5-wall-2",
+          "from": "room-5-v1",
+          "to": "room-5-v2",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-5-wall-3",
+          "from": "room-5-v2",
+          "to": "room-5-v3",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-5-wall-4",
+          "from": "room-5-v3",
+          "to": "room-5-v0",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-7-wall-1",
+          "from": "room-7-v0",
+          "to": "room-7-v1",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-7-wall-2",
+          "from": "room-7-v1",
+          "to": "room-7-v2",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-7-wall-3",
+          "from": "room-7-v2",
+          "to": "room-7-v3",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-7-wall-4",
+          "from": "room-7-v3",
+          "to": "room-7-v4",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-7-wall-5",
+          "from": "room-7-v4",
+          "to": "room-7-v5",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-7-wall-6",
+          "from": "room-7-v5",
+          "to": "room-7-v6",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-7-wall-7",
+          "from": "room-7-v6",
+          "to": "room-7-v7",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-7-wall-8",
+          "from": "room-7-v7",
+          "to": "room-7-v0",
+          "kind": "INTERIOR_BEARING",
+          "thicknessMm": 200,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-8-wall-1",
+          "from": "room-8-v0",
+          "to": "room-8-v1",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-8-wall-2",
+          "from": "room-8-v1",
+          "to": "room-8-v2",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-8-wall-3",
+          "from": "room-8-v2",
+          "to": "room-8-v3",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-8-wall-4",
+          "from": "room-8-v3",
+          "to": "room-8-v0",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-4-wall-1",
+          "from": "room-4-v0",
+          "to": "room-4-v1",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-4-wall-2",
+          "from": "room-4-v1",
+          "to": "room-4-v2",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-4-wall-3",
+          "from": "room-4-v2",
+          "to": "room-4-v3",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-4-wall-4",
+          "from": "room-4-v3",
+          "to": "room-4-v4",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-4-wall-5",
+          "from": "room-4-v4",
+          "to": "room-4-v5",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-4-wall-6",
+          "from": "room-4-v5",
+          "to": "room-4-v6",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-4-wall-7",
+          "from": "room-4-v6",
+          "to": "room-4-v7",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-4-wall-8",
+          "from": "room-4-v7",
+          "to": "room-4-v0",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-1-wall-1",
+          "from": "room-1-v0",
+          "to": "room-1-v1",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-1-wall-2",
+          "from": "room-1-v1",
+          "to": "room-1-v2",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-1-wall-3",
+          "from": "room-1-v2",
+          "to": "room-1-v3",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-1-wall-4",
+          "from": "room-1-v3",
+          "to": "room-1-v0",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-3-wall-1",
+          "from": "room-3-v0",
+          "to": "room-3-v1",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-3-wall-2",
+          "from": "room-3-v1",
+          "to": "room-3-v2",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-3-wall-3",
+          "from": "room-3-v2",
+          "to": "room-3-v3",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-3-wall-4",
+          "from": "room-3-v3",
+          "to": "room-3-v0",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-2-wall-1",
+          "from": "room-2-v0",
+          "to": "room-2-v1",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-2-wall-2",
+          "from": "room-2-v1",
+          "to": "room-2-v2",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-2-wall-3",
+          "from": "room-2-v2",
+          "to": "room-2-v3",
+          "kind": "EXTERIOR_BEARING",
+          "thicknessMm": 300,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        },
+        {
+          "id": "room-2-wall-4",
+          "from": "room-2-v3",
+          "to": "room-2-v0",
+          "kind": "PARTITION",
+          "thicknessMm": 120,
+          "heightMm": 3000,
+          "source": {
+            "geometry": "reconstructed_from_visible_room_finish_line",
+            "thickness": "assumed",
+            "structuralRole": "assumed",
+            "needsVerification": true,
+            "confidence": "LOW"
+          }
+        }
+      ],
+      "openings": [
+        {
+          "id": "window-room6-top",
+          "type": "WINDOW",
+          "wallId": "room-6-wall-1",
+          "offsetMm": 2500,
+          "widthMm": 1500,
+          "heightMm": 1400,
+          "bottomMm": 900,
+          "source": {
+            "status": "INFERRED_FROM_PHOTO",
+            "needsVerification": true,
+            "confidence": "MEDIUM",
+            "note": "Approximate position from visible opening mark on upper wall."
+          }
+        },
+        {
+          "id": "window-room6-left",
+          "type": "WINDOW",
+          "wallId": "room-6-wall-6",
+          "offsetMm": 1200,
+          "widthMm": 1400,
+          "heightMm": 1400,
+          "bottomMm": 900,
+          "source": {
+            "status": "INFERRED_FROM_PHOTO",
+            "needsVerification": true,
+            "confidence": "MEDIUM",
+            "note": "Approximate position from visible opening mark on left façade."
+          }
+        },
+        {
+          "id": "window-room5-left",
+          "type": "WINDOW",
+          "wallId": "room-5-wall-4",
+          "offsetMm": 1300,
+          "widthMm": 1400,
+          "heightMm": 1400,
+          "bottomMm": 900,
+          "source": {
+            "status": "INFERRED_FROM_PHOTO",
+            "needsVerification": true,
+            "confidence": "MEDIUM",
+            "note": "Approximate position from visible opening mark on left façade."
+          }
+        },
+        {
+          "id": "window-room5-bottom",
+          "type": "WINDOW",
+          "wallId": "room-5-wall-3",
+          "offsetMm": 1100,
+          "widthMm": 1700,
+          "heightMm": 1400,
+          "bottomMm": 900,
+          "source": {
+            "status": "INFERRED_FROM_PHOTO",
+            "needsVerification": true,
+            "confidence": "LOW",
+            "note": "Possible façade opening; photograph is not fully clear."
+          }
+        },
+        {
+          "id": "window-room7-right",
+          "type": "WINDOW",
+          "wallId": "room-7-wall-6",
+          "offsetMm": 1500,
+          "widthMm": 1700,
+          "heightMm": 1400,
+          "bottomMm": 900,
+          "source": {
+            "status": "INFERRED_FROM_PHOTO",
+            "needsVerification": true,
+            "confidence": "LOW",
+            "note": "Exterior opening inferred; exact position not dimensioned."
+          }
+        },
+        {
+          "id": "balcony-opening",
+          "type": "DOOR",
+          "wallId": "room-8-wall-3",
+          "offsetMm": 950,
+          "widthMm": 1200,
+          "heightMm": 2200,
+          "bottomMm": 0,
+          "source": {
+            "status": "INFERRED_FROM_PHOTO",
+            "needsVerification": true,
+            "confidence": "LOW",
+            "note": "Balcony access inferred from plan; exact adjacent room/opening must be verified."
+          },
+          "swing": {
+            "hinge": "UNKNOWN",
+            "direction": "UNKNOWN"
+          }
+        },
+        {
+          "id": "door-room6-room4",
+          "type": "DOOR",
+          "wallId": "room-6-wall-3",
+          "offsetMm": 200,
+          "widthMm": 900,
+          "heightMm": 2100,
+          "bottomMm": 0,
+          "source": {
+            "status": "INFERRED_FROM_PHOTO",
+            "needsVerification": true,
+            "confidence": "LOW",
+            "note": "Connection to circulation area inferred."
+          },
+          "swing": {
+            "hinge": "UNKNOWN",
+            "direction": "UNKNOWN"
+          }
+        },
+        {
+          "id": "door-room5-room4",
+          "type": "DOOR",
+          "wallId": "room-5-wall-2",
+          "offsetMm": 900,
+          "widthMm": 900,
+          "heightMm": 2100,
+          "bottomMm": 0,
+          "source": {
+            "status": "INFERRED_FROM_PHOTO",
+            "needsVerification": true,
+            "confidence": "LOW",
+            "note": "Connection to circulation area inferred."
+          },
+          "swing": {
+            "hinge": "UNKNOWN",
+            "direction": "UNKNOWN"
+          }
+        },
+        {
+          "id": "door-room7-room4",
+          "type": "DOOR",
+          "wallId": "room-7-wall-7",
+          "offsetMm": 1450,
+          "widthMm": 1000,
+          "heightMm": 2200,
+          "bottomMm": 0,
+          "source": {
+            "status": "INFERRED_FROM_PHOTO",
+            "needsVerification": true,
+            "confidence": "LOW",
+            "note": "Connection to central circulation area inferred."
+          },
+          "swing": {
+            "hinge": "UNKNOWN",
+            "direction": "UNKNOWN"
+          }
+        },
+        {
+          "id": "door-room4-room1",
+          "type": "DOOR",
+          "wallId": "room-4-wall-4",
+          "offsetMm": 250,
+          "widthMm": 800,
+          "heightMm": 2100,
+          "bottomMm": 0,
+          "source": {
+            "status": "INFERRED_FROM_PHOTO",
+            "needsVerification": true,
+            "confidence": "LOW",
+            "note": "Internal door inferred."
+          },
+          "swing": {
+            "hinge": "UNKNOWN",
+            "direction": "UNKNOWN"
+          }
+        },
+        {
+          "id": "door-room4-room3",
+          "type": "DOOR",
+          "wallId": "room-4-wall-7",
+          "offsetMm": 200,
+          "widthMm": 900,
+          "heightMm": 2100,
+          "bottomMm": 0,
+          "source": {
+            "status": "INFERRED_FROM_PHOTO",
+            "needsVerification": true,
+            "confidence": "LOW",
+            "note": "Internal/entry connection inferred."
+          },
+          "swing": {
+            "hinge": "UNKNOWN",
+            "direction": "UNKNOWN"
+          }
+        }
+      ],
+      "rooms": [
+        {
+          "id": "room-6",
+          "name": "Room 6",
+          "number": 6,
+          "declaredAreaM2": 22.7,
+          "ceilingHeightMm": 3000,
+          "floorPolygon": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 5330,
+              "y": 0
+            },
+            {
+              "x": 5330,
+              "y": 4970
+            },
+            {
+              "x": 4050,
+              "y": 4970
+            },
+            {
+              "x": 4050,
+              "y": 4050
+            },
+            {
+              "x": 0,
+              "y": 4050
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "room-6-wall-1"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "room-6-wall-2"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "room-6-wall-3"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "room-6-wall-4"
+            },
+            {
+              "edgeIndex": 4,
+              "wallId": "room-6-wall-5"
+            },
+            {
+              "edgeIndex": 5,
+              "wallId": "room-6-wall-6"
+            }
+          ],
+          "sourceMeasurements": {
+            "topM": 5.33,
+            "leftM": 4.05,
+            "lowerSegmentM": 4.05,
+            "rightM": 4.97,
+            "notchWidthM": 1.28
+          },
+          "reconstructionConfidence": "HIGH"
+        },
+        {
+          "id": "room-5",
+          "name": "Room 5",
+          "number": 5,
+          "declaredAreaM2": 13.9,
+          "ceilingHeightMm": 3000,
+          "floorPolygon": [
+            {
+              "x": 0,
+              "y": 4200
+            },
+            {
+              "x": 3900,
+              "y": 4200
+            },
+            {
+              "x": 3900,
+              "y": 7770
+            },
+            {
+              "x": 0,
+              "y": 7770
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "room-5-wall-1"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "room-5-wall-2"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "room-5-wall-3"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "room-5-wall-4"
+            }
+          ],
+          "sourceMeasurements": {
+            "widthM": 3.9,
+            "heightM": 3.57
+          },
+          "reconstructionConfidence": "HIGH"
+        },
+        {
+          "id": "room-7",
+          "name": "Room 7",
+          "number": 7,
+          "declaredAreaM2": 32.6,
+          "ceilingHeightMm": 3000,
+          "floorPolygon": [
+            {
+              "x": 5630,
+              "y": -100
+            },
+            {
+              "x": 7640,
+              "y": -100
+            },
+            {
+              "x": 7640,
+              "y": -528
+            },
+            {
+              "x": 9650,
+              "y": -528
+            },
+            {
+              "x": 9650,
+              "y": 0
+            },
+            {
+              "x": 11080,
+              "y": 0
+            },
+            {
+              "x": 11080,
+              "y": 5750
+            },
+            {
+              "x": 5630,
+              "y": 5750
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "room-7-wall-1"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "room-7-wall-2"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "room-7-wall-3"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "room-7-wall-4"
+            },
+            {
+              "edgeIndex": 4,
+              "wallId": "room-7-wall-5"
+            },
+            {
+              "edgeIndex": 5,
+              "wallId": "room-7-wall-6"
+            },
+            {
+              "edgeIndex": 6,
+              "wallId": "room-7-wall-7"
+            },
+            {
+              "edgeIndex": 7,
+              "wallId": "room-7-wall-8"
+            }
+          ],
+          "sourceMeasurements": {
+            "leftM": 5.85,
+            "rightM": 5.75,
+            "bottomM": 5.45,
+            "topFragmentLeftM": 2.01,
+            "topFragmentRightM": 2.25
+          },
+          "reconstructionConfidence": "MEDIUM"
+        },
+        {
+          "id": "room-8",
+          "name": "Room 8 / Balcony",
+          "number": 8,
+          "declaredAreaM2": 4.4,
+          "ceilingHeightMm": 3000,
+          "floorPolygon": [
+            {
+              "x": 5200,
+              "y": -2100
+            },
+            {
+              "x": 8350,
+              "y": -2100
+            },
+            {
+              "x": 8350,
+              "y": -700
+            },
+            {
+              "x": 5200,
+              "y": -700
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "room-8-wall-1"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "room-8-wall-2"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "room-8-wall-3"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "room-8-wall-4"
+            }
+          ],
+          "sourceMeasurements": {
+            "widthM": 3.15,
+            "heightM": 1.4
+          },
+          "reconstructionConfidence": "HIGH"
+        },
+        {
+          "id": "room-4",
+          "name": "Room 4",
+          "number": 4,
+          "declaredAreaM2": 6.1,
+          "ceilingHeightMm": 3000,
+          "floorPolygon": [
+            {
+              "x": 4200,
+              "y": 5120
+            },
+            {
+              "x": 5480,
+              "y": 5120
+            },
+            {
+              "x": 5480,
+              "y": 6200
+            },
+            {
+              "x": 7350,
+              "y": 6200
+            },
+            {
+              "x": 7350,
+              "y": 7650
+            },
+            {
+              "x": 5480,
+              "y": 7650
+            },
+            {
+              "x": 5480,
+              "y": 7800
+            },
+            {
+              "x": 4200,
+              "y": 7800
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "room-4-wall-1"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "room-4-wall-2"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "room-4-wall-3"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "room-4-wall-4"
+            },
+            {
+              "edgeIndex": 4,
+              "wallId": "room-4-wall-5"
+            },
+            {
+              "edgeIndex": 5,
+              "wallId": "room-4-wall-6"
+            },
+            {
+              "edgeIndex": 6,
+              "wallId": "room-4-wall-7"
+            },
+            {
+              "edgeIndex": 7,
+              "wallId": "room-4-wall-8"
+            }
+          ],
+          "sourceMeasurements": {
+            "upperWidthM": 1.28,
+            "mainHeightM": 2.68,
+            "extensionWidthM": 1.87,
+            "extensionHeightM": 1.45
+          },
+          "reconstructionConfidence": "MEDIUM"
+        },
+        {
+          "id": "room-1",
+          "name": "Room 1",
+          "number": 1,
+          "declaredAreaM2": 3.3,
+          "ceilingHeightMm": 3000,
+          "floorPolygon": [
+            {
+              "x": 7500,
+              "y": 5900
+            },
+            {
+              "x": 9350,
+              "y": 5900
+            },
+            {
+              "x": 9350,
+              "y": 7670
+            },
+            {
+              "x": 7500,
+              "y": 7670
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "room-1-wall-1"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "room-1-wall-2"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "room-1-wall-3"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "room-1-wall-4"
+            }
+          ],
+          "sourceMeasurements": {
+            "widthM": 1.85,
+            "heightM": 1.77
+          },
+          "reconstructionConfidence": "HIGH"
+        },
+        {
+          "id": "room-3",
+          "name": "Room 3",
+          "number": 3,
+          "declaredAreaM2": 3.6,
+          "ceilingHeightMm": 3000,
+          "floorPolygon": [
+            {
+              "x": 4900,
+              "y": 7950
+            },
+            {
+              "x": 7150,
+              "y": 7950
+            },
+            {
+              "x": 7150,
+              "y": 9550
+            },
+            {
+              "x": 4900,
+              "y": 9550
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "room-3-wall-1"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "room-3-wall-2"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "room-3-wall-3"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "room-3-wall-4"
+            }
+          ],
+          "sourceMeasurements": {
+            "widthM": 2.25,
+            "heightM": 1.6
+          },
+          "reconstructionConfidence": "HIGH"
+        },
+        {
+          "id": "room-2",
+          "name": "Room 2",
+          "number": 2,
+          "declaredAreaM2": 1.8,
+          "ceilingHeightMm": 3000,
+          "floorPolygon": [
+            {
+              "x": 8000,
+              "y": 7900
+            },
+            {
+              "x": 9150,
+              "y": 7900
+            },
+            {
+              "x": 9150,
+              "y": 9500
+            },
+            {
+              "x": 8000,
+              "y": 9500
+            }
+          ],
+          "boundaryEdges": [
+            {
+              "edgeIndex": 0,
+              "wallId": "room-2-wall-1"
+            },
+            {
+              "edgeIndex": 1,
+              "wallId": "room-2-wall-2"
+            },
+            {
+              "edgeIndex": 2,
+              "wallId": "room-2-wall-3"
+            },
+            {
+              "edgeIndex": 3,
+              "wallId": "room-2-wall-4"
+            }
+          ],
+          "sourceMeasurements": {
+            "widthM": 1.15,
+            "heightM": 1.6
+          },
+          "reconstructionConfidence": "HIGH"
+        }
+      ],
+      "structural": {
+        "columns": [],
+        "beams": [],
+        "note": "No columns/beams were added because their geometry cannot be identified reliably from this photograph."
+      }
+    }
+  ],
+  "demoExpectedMetrics": {
+    "purpose": "REFERENCE/TEST FIXTURE ONLY. Runtime must calculate from geometry.",
+    "rooms": [
+      {
+        "roomId": "room-6",
+        "declaredAreaM2": 22.7,
+        "reconstructedFloorAreaM2": 22.7641,
+        "differenceFromDeclaredM2": 0.0641,
+        "perimeterM": 20.6,
+        "wallGrossAreaM2": 61.8,
+        "openingsAreaM2": 5.95,
+        "wallNetFinishAreaM2": 55.85,
+        "doorsCountInferred": 1,
+        "windowsCountInferred": 2,
+        "wallSurfaces": [
+          {
+            "wallId": "room-6-wall-1",
+            "finishLengthM": 5.33,
+            "grossAreaM2": 15.99,
+            "openingsAreaM2": 2.1,
+            "netFinishAreaM2": 13.89
+          },
+          {
+            "wallId": "room-6-wall-2",
+            "finishLengthM": 4.97,
+            "grossAreaM2": 14.91,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 14.91
+          },
+          {
+            "wallId": "room-6-wall-3",
+            "finishLengthM": 1.28,
+            "grossAreaM2": 3.84,
+            "openingsAreaM2": 1.89,
+            "netFinishAreaM2": 1.95
+          },
+          {
+            "wallId": "room-6-wall-4",
+            "finishLengthM": 0.92,
+            "grossAreaM2": 2.76,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 2.76
+          },
+          {
+            "wallId": "room-6-wall-5",
+            "finishLengthM": 4.05,
+            "grossAreaM2": 12.15,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 12.15
+          },
+          {
+            "wallId": "room-6-wall-6",
+            "finishLengthM": 4.05,
+            "grossAreaM2": 12.15,
+            "openingsAreaM2": 1.96,
+            "netFinishAreaM2": 10.19
+          }
+        ]
+      },
+      {
+        "roomId": "room-5",
+        "declaredAreaM2": 13.9,
+        "reconstructedFloorAreaM2": 13.923,
+        "differenceFromDeclaredM2": 0.023,
+        "perimeterM": 14.94,
+        "wallGrossAreaM2": 44.82,
+        "openingsAreaM2": 6.23,
+        "wallNetFinishAreaM2": 38.59,
+        "doorsCountInferred": 1,
+        "windowsCountInferred": 2,
+        "wallSurfaces": [
+          {
+            "wallId": "room-5-wall-1",
+            "finishLengthM": 3.9,
+            "grossAreaM2": 11.7,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 11.7
+          },
+          {
+            "wallId": "room-5-wall-2",
+            "finishLengthM": 3.57,
+            "grossAreaM2": 10.71,
+            "openingsAreaM2": 1.89,
+            "netFinishAreaM2": 8.82
+          },
+          {
+            "wallId": "room-5-wall-3",
+            "finishLengthM": 3.9,
+            "grossAreaM2": 11.7,
+            "openingsAreaM2": 2.38,
+            "netFinishAreaM2": 9.32
+          },
+          {
+            "wallId": "room-5-wall-4",
+            "finishLengthM": 3.57,
+            "grossAreaM2": 10.71,
+            "openingsAreaM2": 1.96,
+            "netFinishAreaM2": 8.75
+          }
+        ]
+      },
+      {
+        "roomId": "room-7",
+        "declaredAreaM2": 32.6,
+        "reconstructedFloorAreaM2": 32.5998,
+        "differenceFromDeclaredM2": -0.0002,
+        "perimeterM": 23.456,
+        "wallGrossAreaM2": 70.368,
+        "openingsAreaM2": 4.58,
+        "wallNetFinishAreaM2": 65.788,
+        "doorsCountInferred": 1,
+        "windowsCountInferred": 1,
+        "wallSurfaces": [
+          {
+            "wallId": "room-7-wall-1",
+            "finishLengthM": 2.01,
+            "grossAreaM2": 6.03,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 6.03
+          },
+          {
+            "wallId": "room-7-wall-2",
+            "finishLengthM": 0.428,
+            "grossAreaM2": 1.284,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 1.284
+          },
+          {
+            "wallId": "room-7-wall-3",
+            "finishLengthM": 2.01,
+            "grossAreaM2": 6.03,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 6.03
+          },
+          {
+            "wallId": "room-7-wall-4",
+            "finishLengthM": 0.528,
+            "grossAreaM2": 1.584,
+            "openingsAreaM2": 2.38,
+            "netFinishAreaM2": -0.796
+          },
+          {
+            "wallId": "room-7-wall-5",
+            "finishLengthM": 1.43,
+            "grossAreaM2": 4.29,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 4.29
+          },
+          {
+            "wallId": "room-7-wall-6",
+            "finishLengthM": 5.75,
+            "grossAreaM2": 17.25,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 17.25
+          },
+          {
+            "wallId": "room-7-wall-7",
+            "finishLengthM": 5.45,
+            "grossAreaM2": 16.35,
+            "openingsAreaM2": 2.2,
+            "netFinishAreaM2": 14.15
+          },
+          {
+            "wallId": "room-7-wall-8",
+            "finishLengthM": 5.85,
+            "grossAreaM2": 17.55,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 17.55
+          }
+        ]
+      },
+      {
+        "roomId": "room-8",
+        "declaredAreaM2": 4.4,
+        "reconstructedFloorAreaM2": 4.41,
+        "differenceFromDeclaredM2": 0.01,
+        "perimeterM": 9.1,
+        "wallGrossAreaM2": 27.3,
+        "openingsAreaM2": 2.64,
+        "wallNetFinishAreaM2": 24.66,
+        "doorsCountInferred": 1,
+        "windowsCountInferred": 0,
+        "wallSurfaces": [
+          {
+            "wallId": "room-8-wall-1",
+            "finishLengthM": 3.15,
+            "grossAreaM2": 9.45,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 9.45
+          },
+          {
+            "wallId": "room-8-wall-2",
+            "finishLengthM": 1.4,
+            "grossAreaM2": 4.2,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 4.2
+          },
+          {
+            "wallId": "room-8-wall-3",
+            "finishLengthM": 3.15,
+            "grossAreaM2": 9.45,
+            "openingsAreaM2": 2.64,
+            "netFinishAreaM2": 6.81
+          },
+          {
+            "wallId": "room-8-wall-4",
+            "finishLengthM": 1.4,
+            "grossAreaM2": 4.2,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 4.2
+          }
+        ]
+      },
+      {
+        "roomId": "room-4",
+        "declaredAreaM2": 6.1,
+        "reconstructedFloorAreaM2": 6.1419,
+        "differenceFromDeclaredM2": 0.0419,
+        "perimeterM": 11.66,
+        "wallGrossAreaM2": 34.98,
+        "openingsAreaM2": 3.57,
+        "wallNetFinishAreaM2": 31.41,
+        "doorsCountInferred": 2,
+        "windowsCountInferred": 0,
+        "wallSurfaces": [
+          {
+            "wallId": "room-4-wall-1",
+            "finishLengthM": 1.28,
+            "grossAreaM2": 3.84,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 3.84
+          },
+          {
+            "wallId": "room-4-wall-2",
+            "finishLengthM": 1.08,
+            "grossAreaM2": 3.24,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 3.24
+          },
+          {
+            "wallId": "room-4-wall-3",
+            "finishLengthM": 1.87,
+            "grossAreaM2": 5.61,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 5.61
+          },
+          {
+            "wallId": "room-4-wall-4",
+            "finishLengthM": 1.45,
+            "grossAreaM2": 4.35,
+            "openingsAreaM2": 1.68,
+            "netFinishAreaM2": 2.67
+          },
+          {
+            "wallId": "room-4-wall-5",
+            "finishLengthM": 1.87,
+            "grossAreaM2": 5.61,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 5.61
+          },
+          {
+            "wallId": "room-4-wall-6",
+            "finishLengthM": 0.15,
+            "grossAreaM2": 0.45,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 0.45
+          },
+          {
+            "wallId": "room-4-wall-7",
+            "finishLengthM": 1.28,
+            "grossAreaM2": 3.84,
+            "openingsAreaM2": 1.89,
+            "netFinishAreaM2": 1.95
+          },
+          {
+            "wallId": "room-4-wall-8",
+            "finishLengthM": 2.68,
+            "grossAreaM2": 8.04,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 8.04
+          }
+        ]
+      },
+      {
+        "roomId": "room-1",
+        "declaredAreaM2": 3.3,
+        "reconstructedFloorAreaM2": 3.2745,
+        "differenceFromDeclaredM2": -0.0255,
+        "perimeterM": 7.24,
+        "wallGrossAreaM2": 21.72,
+        "openingsAreaM2": 0,
+        "wallNetFinishAreaM2": 21.72,
+        "doorsCountInferred": 0,
+        "windowsCountInferred": 0,
+        "wallSurfaces": [
+          {
+            "wallId": "room-1-wall-1",
+            "finishLengthM": 1.85,
+            "grossAreaM2": 5.55,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 5.55
+          },
+          {
+            "wallId": "room-1-wall-2",
+            "finishLengthM": 1.77,
+            "grossAreaM2": 5.31,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 5.31
+          },
+          {
+            "wallId": "room-1-wall-3",
+            "finishLengthM": 1.85,
+            "grossAreaM2": 5.55,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 5.55
+          },
+          {
+            "wallId": "room-1-wall-4",
+            "finishLengthM": 1.77,
+            "grossAreaM2": 5.31,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 5.31
+          }
+        ]
+      },
+      {
+        "roomId": "room-3",
+        "declaredAreaM2": 3.6,
+        "reconstructedFloorAreaM2": 3.6,
+        "differenceFromDeclaredM2": 0.0,
+        "perimeterM": 7.7,
+        "wallGrossAreaM2": 23.1,
+        "openingsAreaM2": 0,
+        "wallNetFinishAreaM2": 23.1,
+        "doorsCountInferred": 0,
+        "windowsCountInferred": 0,
+        "wallSurfaces": [
+          {
+            "wallId": "room-3-wall-1",
+            "finishLengthM": 2.25,
+            "grossAreaM2": 6.75,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 6.75
+          },
+          {
+            "wallId": "room-3-wall-2",
+            "finishLengthM": 1.6,
+            "grossAreaM2": 4.8,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 4.8
+          },
+          {
+            "wallId": "room-3-wall-3",
+            "finishLengthM": 2.25,
+            "grossAreaM2": 6.75,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 6.75
+          },
+          {
+            "wallId": "room-3-wall-4",
+            "finishLengthM": 1.6,
+            "grossAreaM2": 4.8,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 4.8
+          }
+        ]
+      },
+      {
+        "roomId": "room-2",
+        "declaredAreaM2": 1.8,
+        "reconstructedFloorAreaM2": 1.84,
+        "differenceFromDeclaredM2": 0.04,
+        "perimeterM": 5.5,
+        "wallGrossAreaM2": 16.5,
+        "openingsAreaM2": 0,
+        "wallNetFinishAreaM2": 16.5,
+        "doorsCountInferred": 0,
+        "windowsCountInferred": 0,
+        "wallSurfaces": [
+          {
+            "wallId": "room-2-wall-1",
+            "finishLengthM": 1.15,
+            "grossAreaM2": 3.45,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 3.45
+          },
+          {
+            "wallId": "room-2-wall-2",
+            "finishLengthM": 1.6,
+            "grossAreaM2": 4.8,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 4.8
+          },
+          {
+            "wallId": "room-2-wall-3",
+            "finishLengthM": 1.15,
+            "grossAreaM2": 3.45,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 3.45
+          },
+          {
+            "wallId": "room-2-wall-4",
+            "finishLengthM": 1.6,
+            "grossAreaM2": 4.8,
+            "openingsAreaM2": 0,
+            "netFinishAreaM2": 4.8
+          }
+        ]
+      }
+    ]
+  },
+  "verificationChecklist": [
+    "Confirm ceiling height.",
+    "Confirm all wall thicknesses.",
+    "Confirm which walls are load-bearing/monolithic.",
+    "Confirm exact door locations, widths, swing directions and heights.",
+    "Confirm exact window locations, widths, sill heights and heights.",
+    "Confirm balcony access opening and its adjacent room.",
+    "Confirm Room 7 stepped upper geometry from original CAD/PDF.",
+    "Confirm Room 4 corridor geometry and door connections.",
+    "Add structural columns/beams only from a structural drawing or reliable dimensions."
+  ]
+}
